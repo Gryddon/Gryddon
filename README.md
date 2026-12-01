@@ -1,4 +1,4 @@
-- he/him; fullstack dev
+- she/them; fullstack dev
 - experience:
   - Lua (2 years)
   - Javascript (2 years)
